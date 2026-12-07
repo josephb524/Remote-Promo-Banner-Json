@@ -9,6 +9,14 @@
       "isActive": true
     },
     {
+      "id": "bible-crossword-promo",
+      "imageURL": "https://promo-tracker.bible-chat-worker.workers.dev/img/biblecrossword?v=2&from=himnario-adventista-android",
+      "destinationURL": "https://play.google.com/store/apps/details?id=com.jose.pimentel.biblecrossword&referrer=utm_source%3Dhimnario-adventista%26utm_medium%3Dpromo-banner",
+      "title": "Elim: Juegos Bíblicos",
+      "subtitle": "Cada crucigrama abre un versículo",
+      "isActive": true
+    },
+    {
       "id": "cairn-daily-bible-promo",
       "imageURL": "https://promo-tracker.bible-chat-worker.workers.dev/img/cairn?from=himnario-adventista-android",
       "destinationURL": "https://play.google.com/store/apps/details?id=com.jose.pimentel.cairn&referrer=utm_source%3Dhimnario-adventista%26utm_medium%3Dpromo-banner",
@@ -22,7 +30,7 @@
       "destinationURL": "https://play.google.com/store/apps/details?id=com.jose.pimentel.interlinearbibleplus&referrer=utm_source%3Dhimnario-adventista%26utm_medium%3Dpromo-banner",
       "title": "Biblia Interlineal: Strong",
       "subtitle": "Hebreo y griego palabra por palabra, con chat bíblico",
-      "isActive": true
+      "isActive": false
     }
   ]
 }

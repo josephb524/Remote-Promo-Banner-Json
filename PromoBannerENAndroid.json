@@ -1,6 +1,14 @@
 {
   "banners": [
     {
+      "id": "bible-crossword-promo",
+      "imageURL": "https://promo-tracker.bible-chat-worker.workers.dev/img/biblecrossword?v=2&from=adventist-hymnal-android",
+      "destinationURL": "https://play.google.com/store/apps/details?id=com.jose.pimentel.biblecrossword&referrer=utm_source%3Dadventist-hymnal%26utm_medium%3Dpromo-banner",
+      "title": "Elim: Bible Word Game",
+      "subtitle": "Solve word puzzles from Bible stories",
+      "isActive": true
+    },
+    {
       "id": "maranatha-dating-promo",
       "imageURL": "https://promo-tracker.bible-chat-worker.workers.dev/img/maranatha",
       "destinationURL": "https://play.google.com/store/apps/details?id=dating.maranatha",
@@ -22,7 +30,7 @@
       "destinationURL": "https://play.google.com/store/apps/details?id=com.jose.pimentel.interlinearbibleplus&referrer=utm_source%3Dadventist-hymnal%26utm_medium%3Dpromo-banner",
       "title": "Interlinear Bible: Strong's",
       "subtitle": "Hebrew and Greek word by word, with Bible chat",
-      "isActive": true
+      "isActive": false
     }
   ]
 }
