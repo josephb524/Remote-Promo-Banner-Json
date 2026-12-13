@@ -8,7 +8,7 @@
       "destinationURL": "https://apps.apple.com/app/apple-store/id6843213936?pt=121666584&ct=promo-banner&mt=8",
       "title": "Patience: Bible Solitaire",
       "subtitle": "Classic solitaire with a daily verse",
-      "isActive": false
+      "isActive": true
     },
     {
       "id": "bible-crossword-promo",
@@ -18,7 +18,7 @@
       "destinationURL": "https://apps.apple.com/app/apple-store/id6834604418?pt=121666584&ct=promo-banner&mt=8",
       "title": "Bible Word Game",
       "subtitle": "Solve word puzzles from Bible stories",
-      "isActive": true
+      "isActive": false
     },
     {
       "id": "bible-charades-promo",
