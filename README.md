@@ -13,6 +13,7 @@ have actually happened here.
 | File | Used by |
 |---|---|
 | `apps.json` | The "More apps" list in all four hymnals |
+| `appsAndroid.json` | The "More apps" list in the Android hymnals (the English one from 1.0.7): Google Play links, no `clickURL`. See below |
 | `PromoBannerEN.json` / `PromoBannerSpanish.json` | Banners in the English / Spanish hymnals |
 | `PromoBannerFR.json` / `PromoBannerPT.json` | Banners in the French / Portuguese hymnals |
 | `PromoBannerSpanishAndroid.json` / `PromoBannerENAndroid.json` | Banners in the Spanish / English Android hymnals (Google Play links). First active banner on the hymn list, second on the lyrics screen; with one, both show it. The apps send no `clickURL` / `dismissURL`, so the tracker counts views only: `?from=himnario-adventista-android` / `adventist-hymnal-android` labels them, and an image URL without it counts as `okhttp` |
@@ -69,6 +70,25 @@ New apps may leave it out of `onlyIn`: Larune (added 2026-10-19) does.
 - `store` keeps `ct=apps-list` so App Store Connect separates these installs
   from banner installs. `clickURL` is the tracker beacon; icons come from raw
   GitHub, never the Worker's `/img/`, so opening the list costs no impression.
+
+## `appsAndroid.json`
+
+The Android hymnals' list: the same entry format as `apps.json`, with three
+differences.
+
+- `store` is the Google Play page, with
+  `&referrer=utm_source%3Dhymnal%26utm_medium%3Dapps-list` so Play Console
+  separates these installs from banner installs.
+- No `clickURL`: the Android hymnals send the tracker no beacons (see the
+  banner files above), so the list counts nothing. Icons still come from raw
+  GitHub.
+- Only apps with an Android version in production on Play. As of 2026-12-12:
+  Elim, Maranatha (US only, as in `apps.json`), Cairn and Interlinear Bible.
+  Bible Charades, Hearken, Pure Path, Larune and La Fe de Jesús have none.
+
+The Android hymnals keep the iOS slugs: `adventist-hymnal` (English, reads the
+file from 1.0.7) and `himnario-adventista` (Spanish, doesn't read it yet).
+Names and pitches are in `en` and `es` only. `validate.py` checks both files.
 
 ## Rule 1 — an Adventist app goes only in the Adventist hymnals
 

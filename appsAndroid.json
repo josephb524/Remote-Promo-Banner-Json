@@ -1,0 +1,101 @@
+{
+  "apps": [
+    {
+      "id": "biblecrossword",
+      "isActive": true,
+      "countries": [],
+      "onlyIn": [
+        "adventist-hymnal",
+        "himnario-adventista"
+      ],
+      "icon": "https://raw.githubusercontent.com/josephb524/Remote-Promo-Banner-Json/main/BibleCrossword.png",
+      "store": "https://play.google.com/store/apps/details?id=com.jose.pimentel.biblecrossword&referrer=utm_source%3Dhymnal%26utm_medium%3Dapps-list",
+      "name": {
+        "en": "Elim: Bible Word Game",
+        "es": "Elim: Crucigramas bíblicos"
+      },
+      "pitch": {
+        "en": "Solve word puzzles from Bible stories",
+        "es": "Cada crucigrama abre un versículo"
+      },
+      "audience": "general",
+      "languages": [
+        "en",
+        "es",
+        "pt"
+      ]
+    },
+    {
+      "id": "maranatha",
+      "isActive": true,
+      "countries": [
+        "US"
+      ],
+      "onlyIn": [
+        "adventist-hymnal",
+        "himnario-adventista"
+      ],
+      "icon": "https://raw.githubusercontent.com/josephb524/Remote-Promo-Banner-Json/main/Maranatha.png",
+      "store": "https://play.google.com/store/apps/details?id=dating.maranatha&referrer=utm_source%3Dhymnal%26utm_medium%3Dapps-list",
+      "name": {
+        "en": "Maranatha",
+        "es": "Maranatha"
+      },
+      "pitch": {
+        "en": "Meet Adventist singles who share your faith",
+        "es": "Conoce solteros adventistas que comparten tu fe"
+      },
+      "audience": "adventist",
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "id": "cairn",
+      "isActive": true,
+      "countries": [],
+      "icon": "https://raw.githubusercontent.com/josephb524/Remote-Promo-Banner-Json/main/Cairn.png",
+      "store": "https://play.google.com/store/apps/details?id=com.jose.pimentel.cairn&referrer=utm_source%3Dhymnal%26utm_medium%3Dapps-list",
+      "name": {
+        "en": "Daily Bible Verse: Cairn",
+        "es": "Versículo del Día: Cairn"
+      },
+      "pitch": {
+        "en": "A verse widget, a devotional and prayer",
+        "es": "Versículo diario, devocional y oración"
+      },
+      "audience": "general",
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ko"
+      ]
+    },
+    {
+      "id": "interlinear",
+      "isActive": true,
+      "countries": [],
+      "icon": "https://raw.githubusercontent.com/josephb524/Remote-Promo-Banner-Json/main/Interlinear-256.png",
+      "store": "https://play.google.com/store/apps/details?id=com.jose.pimentel.interlinearbibleplus&referrer=utm_source%3Dhymnal%26utm_medium%3Dapps-list",
+      "name": {
+        "en": "Interlinear Bible: Strong's",
+        "es": "Biblia Interlineal: Strong"
+      },
+      "pitch": {
+        "en": "Hebrew and Greek word by word, with Bible chat",
+        "es": "Hebreo, griego y chat bíblico"
+      },
+      "audience": "general",
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "pt",
+        "de",
+        "ko"
+      ]
+    }
+  ]
+}
