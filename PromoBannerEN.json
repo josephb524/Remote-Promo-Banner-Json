@@ -1,6 +1,16 @@
 {
   "banners": [
     {
+      "id": "bible-solitaire-promo",
+      "imageURL": "https://promo-tracker.bible-chat-worker.workers.dev/img/patience",
+      "clickURL": "https://promo-tracker.bible-chat-worker.workers.dev/hit/patience",
+      "dismissURL": "https://promo-tracker.bible-chat-worker.workers.dev/dismiss/patience",
+      "destinationURL": "https://apps.apple.com/app/apple-store/id6843213936?pt=121666584&ct=promo-banner&mt=8",
+      "title": "Patience: Bible Solitaire",
+      "subtitle": "Classic solitaire with a daily verse",
+      "isActive": false
+    },
+    {
       "id": "bible-crossword-promo",
       "imageURL": "https://promo-tracker.bible-chat-worker.workers.dev/img/biblecrossword?v=2",
       "clickURL": "https://promo-tracker.bible-chat-worker.workers.dev/hit/biblecrossword",

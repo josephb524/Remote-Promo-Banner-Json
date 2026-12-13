@@ -1,6 +1,37 @@
 {
   "apps": [
     {
+      "id": "patience",
+      "isActive": true,
+      "countries": [],
+      "onlyIn": [
+        "adventist-hymnal",
+        "himnario-adventista",
+        "harpacrista"
+      ],
+      "icon": "https://raw.githubusercontent.com/josephb524/Remote-Promo-Banner-Json/main/Patience.png",
+      "store": "https://apps.apple.com/app/apple-store/id6843213936?pt=121666584&ct=apps-list&mt=8",
+      "clickURL": "https://promo-tracker.bible-chat-worker.workers.dev/hit/patience?from=apps-list",
+      "name": {
+        "en": "Patience: Bible Solitaire",
+        "es": "Solitario bíblico",
+        "fr": "Patience: Bible Solitaire",
+        "pt": "Paciência bíblica"
+      },
+      "pitch": {
+        "en": "Classic solitaire with a daily verse",
+        "es": "Solitario clásico y versículo del día",
+        "fr": "Solitaire biblique (anglais, espagnol, portugais)",
+        "pt": "Paciência clássica e versículo do dia"
+      },
+      "audience": "general",
+      "languages": [
+        "en",
+        "es",
+        "pt"
+      ]
+    },
+    {
       "id": "biblecrossword",
       "isActive": true,
       "countries": [],
